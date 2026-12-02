@@ -6,7 +6,7 @@ Hi, I'm Batt — I build quantitative trading systems, data infrastructure to li
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarat-sonsuk/)
 [![Follow](https://img.shields.io/github/followers/lumduan?label=Follow&style=flat-square&logo=github)](https://github.com/lumduan?tab=followers)
-[![PyPI](https://img.shields.io/badge/PyPI-tvkit·settfex·binance--th-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/tvkit/)
+[![PyPI](https://img.shields.io/badge/PyPI-settfex·binance--th-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/user/lumduan/)
 [![Email](https://img.shields.io/badge/Email-say%20hi-E85A9C?style=flat-square&logo=gmail&logoColor=white)](mailto:b@candythink.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-lumduan.github.io-9B7BD8?style=flat-square&logo=githubpages&logoColor=white)](https://lumduan.github.io)
 
@@ -14,11 +14,12 @@ Hi, I'm Batt — I build quantitative trading systems, data infrastructure to li
 
 | Repo | What | Status |
 |---|---|---|
-| [`tvkit`](https://github.com/lumduan/tvkit) | Async TradingView market data | PyPI |
 | [`settfex`](https://github.com/lumduan/settfex) | Thai SET/TFEX data, LLM-ready | PyPI |
 | [`csm-set`](https://github.com/lumduan/csm-set) | Cross-sectional momentum on the SET | **live-tested** |
 | [`binance-th`](https://github.com/lumduan/binance-th) | Async Binance Thailand API | PyPI |
 | [`thai-securities-data`](https://github.com/lumduan/thai-securities-data) | 900+ SET/mai companies, free API | API |
+
+tvkit was withdrawn in December 2026 following a request from TradingView. It is no longer maintained or distributed.
 
 
 <!-- candythink · lumduan profile readme -->
